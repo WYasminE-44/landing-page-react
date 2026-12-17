@@ -1,0 +1,76 @@
+.stats-container {
+  position: absolute;
+  bottom: 0;          
+  left: 50%;       
+  z-index: 10;           
+  width: 60%;         
+  height: 150px;  
+  background-color: #D4AF37;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  animation: entrarStatsDesdeAbajo 0.8s ease-out forwards; 
+}
+@keyframes entrarStatsDesdeAbajo {
+  from {
+    transform: translate(-50%, 100px); 
+    opacity: 0;
+  }
+  to {
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+}
+
+.stat-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 0 40px;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+}
+
+.stat-box:last-child {
+  border-right: none;
+}
+
+.stat-number {
+  font-size: 20px;
+  font-weight: 700;
+  color: #e7e1ce; 
+  margin-right: 20px;
+}
+
+.stat-text h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.stat-text p {
+  font-size: 11px;
+  color: black;
+  margin-top: 2px;
+}
+
+.stat-arrow-btn {
+  position: absolute;
+  right: 40px;
+  background-color: #AAD437;
+  border: none;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%; 
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s;
+}
+
+.stat-arrow-btn:hover {
+  background-color: black;
+}

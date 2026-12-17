@@ -1,0 +1,30 @@
+.hero-title {
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.hero-promo {
+  margin-bottom: 35px;
+}
+
+.hero-promo h2 {
+  color: #FFD700;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero-promo p {
+  color: #D4AF37;
+  font-size: 13px;
+  opacity: 0.8;
+  margin-top: 5px;
+}
+
+.voucher-code {
+  font-weight: 700;
+  text-decoration: underline;
+}

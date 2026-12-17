@@ -1,0 +1,60 @@
+:root {
+  --color-sidebar: #FDE047;
+  --transicion-rapida: transform 0.5s ease;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 280px;
+  height: 50vh; 
+  background-color: var(--color-sidebar);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; 
+  padding: 20px 0;
+  z-index: 9999;
+  animation: entrarDesdeDerecha 0.8s ease-out forwards;
+}
+
+@keyframes entrarDesdeDerecha {
+  from {
+    transform: translateX(100%); 
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.sidebar-icons {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;   
+  gap: 35px;              
+  width: 100%;
+  margin: auto 0;        
+}
+
+
+.social-icon {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.social-icon img {
+  width: 28px;           
+  height: 28px;
+  object-fit: contain;
+  transition: var(--transicion-rapida);
+}
+
+.social-icon:hover img {
+  transform: scale(1.2);
+}
